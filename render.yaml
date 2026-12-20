@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: feiyue-shangan
+    runtime: node
+    plan: free
+    buildCommand: 'true'
+    startCommand: node server.js
+    envVars:
+      - key: AI_API_KEY
+        sync: false
+      - key: AI_MODEL
+        value: deepseek-chat

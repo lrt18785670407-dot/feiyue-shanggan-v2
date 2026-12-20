@@ -1,0 +1,1 @@
+{"name":"feiyue-shangan","version":"1.0.0","private":true,"description":"粉色公考备考工作台","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
